@@ -55,6 +55,8 @@ renamed_modules = {
     # OCA/web
     "web_widget_product_label_section_and_note": "web_widget_product_label_section_and_note_name_visibility",  # noqa: E501
     # OCA/...
+    # SE7
+    "se7_project_usability": "se7_sale_project_usability",
     # se7
     "se7_advanced_timesheet": "se7_hr_timesheet_systray",
     "se7_advanced_timesheet_helpdesk": "se7_hr_timesheet_systray_helpdesk",
@@ -112,6 +114,9 @@ merged_modules = {
     # OCA/stock-logistics-workflow
     "stock_move_line_auto_fill": "stock",
     # OCA/...
+    # SE7
+    "se7_product_price_policy_bom_glue_variable_quantity": "se7_product_price_policy_bom",  # noqa: E501
+    "se7_stock_return_picking": "stock",
     # se7
     "se7_module_log": "se7_module_usability",
     "se7_module_to_upgrade": "se7_module_usability",
@@ -141,4 +146,5 @@ merged_models = {
     "microsoft.calendar.credentials": "res.users.settings",
     "mrp.document": "product.document",
     # OCA/...
+
 }
