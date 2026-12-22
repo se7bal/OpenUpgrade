@@ -55,6 +55,8 @@ renamed_modules = {
     # OCA/web
     "web_widget_product_label_section_and_note": "web_widget_product_label_section_and_note_name_visibility",  # noqa: E501
     # OCA/...
+    # SE7
+    "se7_project_usability": "se7_sale_project_usability",
 }
 
 # Merged modules contain a mapping from old module names to other,
@@ -107,6 +109,9 @@ merged_modules = {
     # OCA/stock-logistics-workflow
     "stock_move_line_auto_fill": "stock",
     # OCA/...
+    # SE7
+    "se7_product_price_policy_bom_glue_variable_quantity": "se7_product_price_policy_bom",  # noqa: E501
+    "se7_stock_return_picking": "stock",
 }
 
 # only used here for upgrade_analysis
