@@ -57,6 +57,11 @@ renamed_modules = {
     # OCA/...
     # SE7
     "se7_project_usability": "se7_sale_project_usability",
+    # se7
+    "se7_advanced_timesheet": "se7_hr_timesheet_systray",
+    "se7_advanced_timesheet_helpdesk": "se7_hr_timesheet_systray_helpdesk",
+    "se7_base_direct_print": "se7_direct_print",
+    "se7_improved_signature_widget": "se7_web_widget_signature_extra_fields",
 }
 
 # Merged modules contain a mapping from old module names to other,
@@ -112,6 +117,9 @@ merged_modules = {
     # SE7
     "se7_product_price_policy_bom_glue_variable_quantity": "se7_product_price_policy_bom",  # noqa: E501
     "se7_stock_return_picking": "stock",
+    # se7
+    "se7_module_log": "se7_module_usability",
+    "se7_module_to_upgrade": "se7_module_usability",
 }
 
 # only used here for upgrade_analysis
