@@ -138,4 +138,5 @@ merged_models = {
     "microsoft.calendar.credentials": "res.users.settings",
     "mrp.document": "product.document",
     # OCA/...
+
 }
