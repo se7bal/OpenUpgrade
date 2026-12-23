@@ -146,6 +146,8 @@ merged_modules = {
     "hr_expense_remove_mobile_link": "hr_expense",
     # OCA/stock-logistics-workflow
     "stock_move_line_auto_fill": "stock",
+    # OCA/web
+    "web_domain_field": "web",
     # OCA/...
     # SE7
     "se7_product_document": "product",
