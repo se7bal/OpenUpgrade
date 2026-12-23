@@ -86,8 +86,22 @@ def assure_service_tracking(env):
     )
 
 
+def preserve_se7_product_document(env):
+    """Preserve legacy se7_product_document table before Odoo native product.document."""
+    if (
+        openupgrade.table_exists(env.cr, "product_document")
+        and openupgrade.column_exists(env.cr, "product_document", "product_template_id")
+        and not openupgrade.column_exists(env.cr, "product_document", "ir_attachment_id")
+    ):
+        openupgrade.rename_tables(
+            env.cr,
+            [("product_document", "se7_legacy_product_document")],
+        )
+
+
 @openupgrade.migrate()
 def migrate(env, version):
+    preserve_se7_product_document(env)
     openupgrade.rename_xmlids(env.cr, xmlid_renames)
     openupgrade.add_columns(env, column_creates)
     fill_product_pricelist_item_columns(env)

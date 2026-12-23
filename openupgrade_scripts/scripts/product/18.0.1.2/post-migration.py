@@ -69,8 +69,51 @@ def delete_combo_items_without_combo(env):
     env["product.combo.item"].search([("combo_id", "=", False)]).unlink()
 
 
+def migrate_se7_product_document(env):
+    """Migrate preserved se7_legacy_product_document rows into native product.document."""
+    if not openupgrade.table_exists(env.cr, "se7_legacy_product_document"):
+        return
+    env.cr.execute(
+        """
+        SELECT id, name, product_template_id
+        FROM se7_legacy_product_document
+        WHERE product_template_id IS NOT NULL
+        ORDER BY id
+        """
+    )
+    rows = env.cr.fetchall()
+    Attachment = env["ir.attachment"].sudo()
+    ProductDoc = env["product.document"].sudo()
+    for legacy_id, doc_name, tmpl_id in rows:
+        att = Attachment.search(
+            [
+                ("res_model", "=", "product.document"),
+                ("res_id", "=", legacy_id),
+                ("res_field", "=", "file"),
+            ],
+            limit=1,
+        )
+        if not att:
+            continue
+        new_att = att.copy(
+            {
+                "name": doc_name or att.name or "document",
+                "res_model": "product.template",
+                "res_id": tmpl_id,
+                "res_field": False,
+            }
+        )
+        ProductDoc.create(
+            {
+                "ir_attachment_id": new_att.id,
+                "active": True,
+            }
+        )
+
+
 @openupgrade.migrate()
 def migrate(env, version):
+    migrate_se7_product_document(env)
     product_document_sequence(env)
     product_template_is_favorite(env)
     res_partner_specific_property_product_pricelist(env)

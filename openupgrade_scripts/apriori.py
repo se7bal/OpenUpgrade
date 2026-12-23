@@ -58,10 +58,34 @@ renamed_modules = {
     # SE7
     "se7_project_usability": "se7_sale_project_usability",
     # se7
+    "se7_account_banking_sepa_direct_debit_fix_document": (
+        "se7_account_banking_sepa_direct_debit_fix"
+    ),
+    "se7_account_move_report_draft_proforma": "se7_account_move_report_proforma",
     "se7_advanced_timesheet": "se7_hr_timesheet_systray",
     "se7_advanced_timesheet_helpdesk": "se7_hr_timesheet_systray_helpdesk",
     "se7_base_direct_print": "se7_direct_print",
+    "se7_binary_preview_widget": "se7_web_widget_binary_add_preview",
+    "se7_crm_computed_expected_revenue": "se7_crm_lead_computed_expected_revenue",
+    "se7_duplicate_sale_lines": "se7_sale_order_line_duplicate",
     "se7_improved_signature_widget": "se7_web_widget_signature_extra_fields",
+    "se7_login_with_rfid": "se7_auth_rfid",
+    "se7_partner_alias_account": "se7_partner_search_alias_show_account",
+    "se7_partner_alias_sale": "se7_partner_search_alias_show_sale",
+    "se7_sale_picking_recreate": "se7_sale_stock_picking_recreate",
+    "se7_split_sale_lines": "se7_sale_order_line_split",
+    "se7_telegram_bot_base": "se7_telegram_bot",
+    "se7_telegram_bot_glue_hr": "se7_telegram_bot_hr_attendance",
+    "se7_telegram_login": "se7_telegram_bot_login",
+    "se7_tree_prevent_order": "se7_list_prevent_order",
+    "se7_whatsapp_integration": "se7_whatsapp_integration_base",
+    # SE7 -> OCA 18.0
+    "se7_geoengine_partner": "geoengine_partner",
+    "se7_partner_alias": "partner_search_alias",
+    "se7_partner_ref_unique": "partner_ref_unique",
+    "se7_rma_batch": "rma_batch",
+    "se7_sale_order_invoicing_finished_task": "sale_order_invoicing_finished_task",
+    "se7_sale_report_hide_tax": "sale_order_report_hide_tax",
 }
 
 # Merged modules contain a mapping from old module names to other,
@@ -115,6 +139,7 @@ merged_modules = {
     "stock_move_line_auto_fill": "stock",
     # OCA/...
     # SE7
+    "se7_product_document": "product",
     "se7_product_price_policy_bom_glue_variable_quantity": "se7_product_price_policy_bom",  # noqa: E501
     "se7_stock_return_picking": "stock",
     # se7
