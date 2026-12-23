@@ -36,6 +36,7 @@ new model account.edi.ubl_cen_en16931 [module account_edi_ubl_cii]
 new model account.edi.ubl_pint [module account_edi_ubl_cii]
 new model account.edi.ubl_pint_eu [module account_edi_ubl_cii]
 new model account.edi.xml.oioubl_21 [module l10n_dk_nemhandel]
+new model account.edi.xml.pint_ae [module l10n_ae_ubl_pint]
 new model account.edi.xml.ubl_hr [module l10n_hr_edi]
 new model account.lock_exception [module account]
 new model account.merge.wizard [module account]
@@ -73,6 +74,7 @@ new model hr.manager.department.report [module hr]
 new model iap.service [module iap]
 new model ir.cron.progress [module base]
 new model ir.embedded.actions [module base]
+new model l10n_ae.transaction.type [module l10n_ae_ubl_pint]
 new model l10n_ar.earnings.scale [module l10n_ar_withholding]
 new model l10n_ar.earnings.scale.line [module l10n_ar_withholding]
 new model l10n_ar.partner.tax [module l10n_ar_withholding]
@@ -93,6 +95,8 @@ new model l10n_in.section.alert [module l10n_in_withholding]
 new model l10n_latam.check [module l10n_latam_check]
 new model l10n_latam.payment.register.check [module l10n_latam_check]
 new model l10n_pl.bank.account.verification [module l10n_pl_bank_verification]
+new model l10n_pl_edi_batch.download [module l10n_pl_edi_batch]
+new model l10n_pl_edi_batch.part [module l10n_pl_edi_batch]
 new model l10n_tr_nilvera_einvoice_extended.account.tax.code [module l10n_tr_nilvera_einvoice_extended]
 new model l10n_tr_nilvera_einvoice_extended.tax.office [module l10n_tr_nilvera_einvoice_extended]
 new model l10n_tw_edi.invoice.cancel [module l10n_tw_edi_ecpay]
@@ -149,7 +153,7 @@ new model website.page.properties.base [module website]
 # Found in other module: 95
 # Found with different type: 8
 # In obsolete models: 34
-# New columns: 1950
+# New columns: 2040
 # Not matched: 866
 ---XML records in module 'general'---
 ERROR: module not in list of installed modules:
